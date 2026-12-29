@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PC Gamer 2027 — Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>[ PC GAMER 2027 // AM4 + RX 7600 ]</h1>
+        <p class="subtitle">Planejador mensal pronto para GitHub Pages (salva tudo no seu navegador).</p>
+      </div>
+      <div class="actions">
+        <button id="btn-sync" title="Tenta buscar na API local (se estiver rodando main.py)">Sincronizar API</button>
+        <button id="btn-reset" class="secondary">Resetar tudo</button>
+      </div>
+    </header>
+
+    <section class="summary">
+      <div class="card">
+        <span class="label">Total Aportado (Ano)</span>
+        <strong id="sum-aporte">R$ 0,00</strong>
+      </div>
+      <div class="card">
+        <span class="label">Total das Peças</span>
+        <strong id="sum-gasto">R$ 0,00</strong>
+      </div>
+      <div class="card">
+        <span class="label">Saldo Final (Dezembro)</span>
+        <strong id="sum-saldo">R$ 0,00</strong>
+      </div>
+      <div class="card">
+        <span class="label">Modo / Status</span>
+        <strong id="sum-updated" class="mono">GitHub Pages (Local)</strong>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Cronograma Mensal (digite quanto você guardou em cada mês)</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Mês</th>
+              <th>Aporte / Guardado (R$)</th>
+              <th>Reserva / Obs.</th>
+              <th>O que comprar</th>
+              <th>Preço (R$)</th>
+              <th>Caixa Final</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-meses"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Peças &amp; Preços (edite direto aqui ou conecte na API Python)</h2>
+      <p class="hint">Tudo que você alterar fica salvo no <code>localStorage</code> do navegador. Se rodar o <code>backend/main.py</code> localmente, clique em "Sincronizar API".</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Peça</th>
+              <th>Mês Alvo</th>
+              <th>Loja</th>
+              <th>Preço PIX (R$)</th>
+              <th>URL do Produto</th>
+              <th>Ação</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-pecas"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
